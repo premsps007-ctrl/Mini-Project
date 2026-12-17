@@ -162,7 +162,7 @@ navigationButtons.forEach(button => {
 
         button.classList.add("active");
 
-        document.getElementById(targetPage)
+        document.getElementById(targetPage) 
             .classList.add("active");
 
         if (targetPage === "scanHistory") {
